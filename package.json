@@ -1,0 +1,18 @@
+{
+  "name": "tg-channel-uploader",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "packageManager": "bun@1.3.13",
+  "scripts": {
+    "start": "bun run src/cli.ts",
+    "upload": "bun run src/cli.ts upload",
+    "updates": "bun run src/cli.ts get-updates",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^6.0.3"
+  }
+}

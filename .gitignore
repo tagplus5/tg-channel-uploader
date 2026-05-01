@@ -1,0 +1,6 @@
+node_modules/
+.env
+.env.*
+!.env.example
+tmp-test-*/
+.tg-channel-uploader/
